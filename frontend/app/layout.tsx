@@ -37,6 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" suppressHydrationWarning className={`${inter.variable} ${notoUrdu.variable} h-full antialiased`}>
       <head>
         <meta name="color-scheme" content="light dark" />
+        <meta name="google-adsense-account" content="ca-pub-1171566549268444" />
         <script
           dangerouslySetInnerHTML={{
             __html: `(function() {
